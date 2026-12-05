@@ -23,7 +23,7 @@ $\color{#1A68A1FF}{cetrus~~~or~~~cet~}$
 </p>
 
 <p align="center">
-    $\color{#1452A1FF}{17~~~~~~y/o~~~~~~~~aspiring~~~pilot~}$
+    $\color{#1452A1FF}{18~~~~~~y/o~~~~~~~~aspiring~~~pilot~}$
 </p>
 
 <p align="center">
