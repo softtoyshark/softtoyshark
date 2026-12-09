@@ -48,15 +48,23 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
 
 <summary>$\color{#1452A1FF}{\texttt{byi}}$ </summary>
 
-  $\color{#1A68A1FF}{\texttt{ ໑ under construction! }}$
+  $\color{#1A68A1FF}{\texttt{ (no need to read thoroughly, just some}}$
+  $\color{#1A68A1FF}{\texttt{more info! int freely) }}$
 
   $\color{#1A68A1FF}{\texttt{ ໑ i am a (brand new) adult!! take that as you will.}}$
-  $\color{#1A68A1FF}{\texttt{ PLEASE lmk if you feel uncomfortable with int/following from me, i will always respect that <3 }}$
+  $\color{#1A68A1FF}{\texttt{ PLEASE lmk if you feel uncomfortable with int/following}}$
+  $\color{#1A68A1FF}{\texttt{ from me, i will always respect that <3}}$
+  
   $\color{#1A68A1FF}{\texttt{ ໑ c+h freely anytime, unless any sort of dni is in name }}$
+  
   $\color{#1A68A1FF}{\texttt{ ໑ i'm usually on pt sitting with friends and offt,}}$
   $\color{#1A68A1FF}{\texttt{ feel free to w2i and ill try to get back! }}$
-  $\color{#1A68A1FF}{\texttt{ ໑ sitting w someone doesnt mean i ship the charaters our skins are help}}$
-  $\color{#1A68A1FF}{\texttt{ ໑ i am a (brand new) adult!! take that as you will }}$
+  
+  $\color{#1A68A1FF}{\texttt{ ໑ sitting w someone doesnt mean i ship our charaters help}}$
+  
+  $\color{#1A68A1FF}{\texttt{ ໑ i am anti harassment, if u see me "bullying" someone}}$
+  $\color{#1A68A1FF}{\texttt{it is a close oomf!}}$
+  $\color{#1A68A1FF}{\texttt{but obv lmk if you think my behavior is overly mean/hurtful and i will stop ofc}}$
   
 </details>
 <br>
@@ -65,7 +73,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
 
   $\color{#1452A1FF}{\texttt{ ໑ wip, in no particular order}}$
   
-  $\color{#1452A1FF}{\texttt{ ໑ books: dc/batman comics (im a very new fan pls have mercy..), }}$
+  $\color{#1452A1FF}{\texttt{ ໑ books: dc/batman comics (new fan pls have mercy..), }}$
   $\color{#1452A1FF}{\texttt{ gregor the overlander series, garfield,}}$
   $\color{#1452A1FF}{\texttt{ howls moving castle, good omens (ex fan), project hail mary,}}$
   $\color{#1452A1FF}{\texttt{ percy jackson, phantom of the opera, raybearer + more! }}$
