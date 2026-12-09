@@ -140,6 +140,14 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   <br>
 </p>
 
+ <div align="center">
+  <details>
+    <summary>${\text{\color{#322FA1FF} ᴛɪᴛʟᴇs/ᴀᴡᴀʀᴅs, ᴛʜᴀɴᴋ ʏᴏᴜ! }}$</summary>
+   
+   [PonyTown-collective](https://github.com/PonyTown-collective)
+   
+   </details>
+
 <p align="center">
   <img src="https://files.catbox.moe/r04unb.png" width=400>
 </p>
