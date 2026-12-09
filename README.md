@@ -71,7 +71,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
 <details>
 <summary>$\color{#1452A1FF}{\texttt{interests}}$</summary>
 
-  $\color{#1452A1FF}{\texttt{ ໑ wip, in no particular order}}$
+  $\color{#1452A1FF}{\texttt{ ໑ always wip, in no particular order}}$
   
   $\color{#1452A1FF}{\texttt{ ໑ books: dc/batman comics (new fan pls have mercy..), }}$
   $\color{#1452A1FF}{\texttt{ gregor the overlander series, garfield,}}$
@@ -101,25 +101,36 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   $\color{#1452A1FF}{\texttt{yeah thats it}}$
 
   $\color{#1452A1FF}{\texttt{ ໑ misc: civil aviation (obv), trad. art,}}$
-  $\color{#1452A1FF}{\texttt{sharks, the color orange, my ocs, + my frens :3}}$
+  $\color{#1452A1FF}{\texttt{sharks, the color orange, my ocs, + my friends :3}}$
   
 </details>
 <br>
 <details>
   <summary>$\color{#322FA1FF}{\texttt{favs!}}$</summary>
   
-  $\color{#322FA1FF}{\texttt{ ໑ wip, in no particular order}}$
+  $\color{#322FA1FF}{\texttt{ ໑ in no particular order}}$
   
-  $\color{#322FA1FF}{\texttt{ ໑ harvey dent/two face , duke thomas/signal : dc }}$
-  $\color{#322FA1FF}{\texttt{ ໑ commander peepers : woy }}$
-  $\color{#322FA1FF}{\texttt{ ໑ mangle : fnaf }}$
-  $\color{#322FA1FF}{\texttt{ ໑ snufkin : moomins }}$
-  $\color{#322FA1FF}{\texttt{ ໑ muriel : good omens }}$
-  $\color{#322FA1FF}{\texttt{ ໑ piper , hearthstone : pjo }}$
-  $\color{#322FA1FF}{\texttt{ ໑ guillermo : wwdits }}$
-  $\color{#322FA1FF}{\texttt{ ໑ eva stratt : phm }}$
-  $\color{#322FA1FF}{\texttt{ ໑ yellow guy : dhmis }}$
-  $\color{#322FA1FF}{\texttt{ ໑ cloudjumper , toothless : fnaf }}$
+  $\color{#322FA1FF}{\texttt{ ♡ harvey dent/two face , duke thomas/signal : dc }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ commander peepers : woy }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ mangle : fnaf }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ snufkin : moomins }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ muriel : good omens }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ piper , hearthstone : pjo }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ guillermo : wwdits }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ eva stratt : phm }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ yellow guy : dhmis }}$
+  
+  $\color{#322FA1FF}{\texttt{ ♡ cloudjumper , toothless : fnaf }}$
+
+  $\color{#322FA1FF}{\texttt{ ♡ pure vanilla : crk }}$
                       <br>
                     </p>
                   </td>
