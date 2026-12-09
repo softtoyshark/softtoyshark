@@ -100,7 +100,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   $\color{#1452A1FF}{\texttt{ ໑ games: fnaf, super mario bros 3, ponytown..}}$
   $\color{#1452A1FF}{\texttt{yeah thats it}}$
 
-  $\color{#1452A1FF}{\texttt{ ໑ misc: civilian aviation (obv), trad. art,}}$
+  $\color{#1452A1FF}{\texttt{ ໑ misc: civil aviation (obv), trad. art,}}$
   $\color{#1452A1FF}{\texttt{sharks, the color orange, my ocs, + my frens :3}}$
   
 </details>
