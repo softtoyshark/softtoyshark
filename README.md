@@ -49,6 +49,15 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
 <summary>$\color{#1452A1FF}{\texttt{byi}}$ </summary>
 
   $\color{#1A68A1FF}{\texttt{ ໑ under construction! }}$
+
+  $\color{#1A68A1FF}{\texttt{ ໑ i am a (brand new) adult!! take that as you will.}}$
+  $\color{#1A68A1FF}{\texttt{ PLEASE lmk if you feel uncomfortable with int/following from me, i will always respect that <3 }}$
+  $\color{#1A68A1FF}{\texttt{ ໑ c+h freely anytime, unless any sort of dni is in name }}$
+  $\color{#1A68A1FF}{\texttt{ ໑ i'm usually on pt sitting with friends and offt,}}$
+  $\color{#1A68A1FF}{\texttt{ feel free to w2i and ill try to get back! }}$
+  $\color{#1A68A1FF}{\texttt{ ໑ sitting w someone doesnt mean i ship the charaters our skins are help}}$
+  $\color{#1A68A1FF}{\texttt{ ໑ i am a (brand new) adult!! take that as you will }}$
+  
 </details>
 <br>
 <details>
@@ -84,12 +93,25 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   $\color{#1452A1FF}{\texttt{yeah thats it}}$
 
   $\color{#1452A1FF}{\texttt{ ໑ misc: civilian aviation (obv), trad. art,}}$
-  $\color{#1452A1FF}{\texttt{sharks, my ocs, + my frens :3}}$
+  $\color{#1452A1FF}{\texttt{sharks, the color orange, my ocs, + my frens :3}}$
+  
 </details>
 <br>
 <details>
   <summary>$\color{#322FA1FF}{\texttt{favs!}}$</summary>
-  $\color{#322FA1FF}{\texttt{coming soon}}$
+  
+  $\color{#322FA1FF}{\texttt{ ໑ wip, in no particular order}}$
+  
+  $\color{#322FA1FF}{\texttt{ ໑ harvey dent/two face , duke thomas/signal : dc }}$
+  $\color{#322FA1FF}{\texttt{ ໑ commander peepers : woy }}$
+  $\color{#322FA1FF}{\texttt{ ໑ mangle : fnaf }}$
+  $\color{#322FA1FF}{\texttt{ ໑ snufkin : moomins }}$
+  $\color{#322FA1FF}{\texttt{ ໑ muriel : good omens }}$
+  $\color{#322FA1FF}{\texttt{ ໑ piper , hearthstone : pjo }}$
+  $\color{#322FA1FF}{\texttt{ ໑ guillermo : wwdits }}$
+  $\color{#322FA1FF}{\texttt{ ໑ eva stratt : phm }}$
+  $\color{#322FA1FF}{\texttt{ ໑ yellow guy : dhmis }}$
+  $\color{#322FA1FF}{\texttt{ ໑ cloudjumper , toothless : fnaf }}$
                       <br>
                     </p>
                   </td>
