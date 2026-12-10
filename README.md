@@ -82,7 +82,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   $\color{#1452A1FF}{\texttt{our flag means death, good omens (ex fan),}}$
   $\color{#1452A1FF}{\texttt{what we do in the shadows (2019), gravity falls, wander over yonder,}}$
   $\color{#1452A1FF}{\texttt{moomins (1990), dont hug me im scared, knights of guinevere,}}$
-  $\color{#1452A1FF}{\texttt{chikin nuggit, amphibia, moon girl + devil dino,}}$
+  $\color{#1452A1FF}{\texttt{chikin nuggit, amphibia, moon girl + devil dino, my adventures with superman,}}$
   $\color{#1452A1FF}{\texttt{moral oral, metal family + more!}}$
 
   $\color{#1452A1FF}{\texttt{ ໑ movies: reanimator, little shop of horrors,}}$
