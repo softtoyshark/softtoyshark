@@ -128,7 +128,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   
   $\color{#322FA1FF}{\texttt{ ♡ yellow guy : dhmis }}$
   
-  $\color{#322FA1FF}{\texttt{ ♡ cloudjumper , toothless : fnaf }}$
+  $\color{#322FA1FF}{\texttt{ ♡ cloudjumper , toothless : httyd }}$
 
   $\color{#322FA1FF}{\texttt{ ♡ pure vanilla : crk }}$
                       <br>
