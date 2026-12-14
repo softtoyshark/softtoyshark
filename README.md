@@ -151,6 +151,10 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
    [pt-everypony](https://github.com/pt-everypony)
 
    [THE-TEMPIST](https://github.com/THE-TEMPIST)
+
+   <summary>${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ᴅᴜᴋᴇ ᴛʜᴏᴍᴀs/sɪɢɴᴀʟ <3 }}$</summary>
+
+   [pt-fandom](https://github.com/pt-fandom)
    
    </details>
 
