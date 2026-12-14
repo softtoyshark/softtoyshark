@@ -144,6 +144,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
   <details>
     <summary>${\text{\color{#322FA1FF} ᴛɪᴛʟᴇs/ᴀᴡᴀʀᴅs, ᴛʜᴀɴᴋ ʏᴏᴜ! }}$</summary>
    
+   <summary>${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ʜᴀʀᴠᴇʏ ᴅᴇɴᴛ/ᴛᴡᴏ ғᴀᴄᴇ <3 }}$</summary>
    
    [PonyTown-collective](https://github.com/PonyTown-collective)
    
