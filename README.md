@@ -151,6 +151,8 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
    [pt-everypony](https://github.com/pt-everypony)
 
    [THE-TEMPIST](https://github.com/THE-TEMPIST)
+   
+   [Bunny-town](https://github.com/Bunny-town)
 
    <summary>${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ᴅᴜᴋᴇ ᴛʜᴏᴍᴀs/sɪɢɴᴀʟ <3 }}$</summary>
 
