@@ -142,9 +142,10 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
 
  <div align="center">
   <details>
-    <summary>${\text{\color{#322FA1FF} ᴛɪᴛʟᴇs/ᴀᴡᴀʀᴅs, ᴛʜᴀɴᴋ ʏᴏᴜ! }}$</summary>
+  <summary>${\text{\color{#322FA1FF} ᴛɪᴛʟᴇs/ᴀᴡᴀʀᴅs, ᴛʜᴀɴᴋ ʏᴏᴜ! }}$</summary>
+
    
-   <summary>${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ʜᴀʀᴠᴇʏ ᴅᴇɴᴛ/ᴛᴡᴏ ғᴀᴄᴇ <3 }}$</summary>
+   ${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ʜᴀʀᴠᴇʏ ᴅᴇɴᴛ/ᴛᴡᴏ ғᴀᴄᴇ <3 }}$
    
    [PonyTown-collective](https://github.com/PonyTown-collective)
    
@@ -154,7 +155,7 @@ $\color{#322FA1FF}{most~~~often~~~offtab~~,~~~c+h~~~freely~}$
    
    [Bunny-town](https://github.com/Bunny-town)
 
-   <summary>${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ᴅᴜᴋᴇ ᴛʜᴏᴍᴀs/sɪɢɴᴀʟ <3 }}$</summary>
+   ${\text{\color{#1452A1FF} ࿓ ᴘᴏɴʏᴛᴏᴡɴ's ᴅᴜᴋᴇ ᴛʜᴏᴍᴀs/sɪɢɴᴀʟ <3 }}$
 
    [pt-fandom](https://github.com/pt-fandom)
    
